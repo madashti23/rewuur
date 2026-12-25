@@ -1,5 +1,7 @@
 # rewuur
 
+[![R-CMD-check](https://github.com/madashti23/rewuur/actions/workflows/r-cmd-check.yml/badge.svg)](https://github.com/madashti23/rewuur/actions/workflows/r-cmd-check.yml)
+
 Rewuu Feedback Forms is AI customer feedback software. `rewuur` is a small R
 package for the Rewuu Feedback Forms REST API: list and read customer feedback
 conversations, and send events to a published form, from R.

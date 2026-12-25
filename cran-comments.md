@@ -6,7 +6,10 @@ conversations and sends events to a published form.
 
 ## R CMD check results
 
-R CMD check results are filled in from the GitHub Actions run below.
+Status: OK (0 errors, 0 warnings, 0 notes) with R 4.6.2 on Ubuntu,
+`R CMD check --as-cran` via r-lib/actions/check-r-package@v2:
+
+- GitHub Actions run: https://github.com/madashti23/rewuur/actions/runs/51818309362
 
 ## Notes
 
