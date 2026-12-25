@@ -59,22 +59,22 @@ expect_error(rewuu_send_event("form", "bad type", "x", api_key = "test-key"), "t
 expect_error(rewuu_send_event("form", "order.delivered", NULL, api_key = "test-key"), "details")
 expect_error(rewuu_send_event("form", "order.delivered", 1, api_key = "test-key"), "details")
 expect_error(
-  rewu_send_event("form", "order.delivered", "x", customer = "nope", api_key = "test-key"),
+  rewuu_send_event("form", "order.delivered", "x", customer = "nope", api_key = "test-key"),
   "customer"
 )
 expect_error(
-  rewu_send_event("form", "order.delivered", "x", references = "nope", api_key = "test-key"),
+  rewuu_send_event("form", "order.delivered", "x", references = "nope", api_key = "test-key"),
   "references"
 )
 expect_error(
-  rewu_send_event(
+  rewuu_send_event(
     "form", "order.delivered", "x",
     idempotency_key = "has,comma", api_key = "test-key"
   ),
   "idempotency_key"
 )
 expect_error(
-  rewu_send_event(
+  rewuu_send_event(
     "form", "order.delivered", "x",
     idempotency_key = "has space", api_key = "test-key"
   ),
@@ -83,7 +83,7 @@ expect_error(
 
 # A valid idempotency key is accepted and the call reaches network handling
 expect_error(
-  rewu_send_event(
+  rewuu_send_event(
     "form", "order.delivered", "x",
     idempotency_key = "visit_42", api_key = "test-key",
     api_base = "https://127.0.0.1:1"
