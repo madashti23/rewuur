@@ -1,0 +1,8 @@
+^\.github$
+^\.gitignore$
+^dist$
+^scripts$
+^package\.json$
+^cran-comments\.md$
+^.*\.Rproj$
+^\.Rproj\.user$

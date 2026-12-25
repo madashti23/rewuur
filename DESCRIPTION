@@ -1,0 +1,20 @@
+Package: rewuur
+Title: R Client for the Rewuu Feedback Forms API
+Version: 0.1.0
+Authors@R:
+    person("Mohammed Ali", "Dashti", email = "madashti23@gmail.com",
+           role = c("aut", "cre"))
+Description: A small client for the Rewuu Feedback Forms REST API.
+    Rewuu Feedback Forms is AI customer feedback software for learning what
+    customers came for, what worked well and what could be better. This
+    package lists and reads customer feedback conversations and sends events
+    to a published form, directly from R. An API key is read from the
+    REWUU_API_KEY environment variable.
+License: MIT + file LICENSE
+URL: https://rewuu.com, https://github.com/madashti23/rewuur
+BugReports: https://github.com/madashti23/rewuur/issues
+Imports:
+    httr2,
+    jsonlite
+Encoding: UTF-8
+NeedsCompilation: no

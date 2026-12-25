@@ -1,0 +1,11 @@
+{
+  "name": "rewuur-repo-checks",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Repository checks for the rewuur R package for Rewuu Feedback Forms.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "scan:wording": "node scripts/wording-scan.mjs"
+  }
+}
